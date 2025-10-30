@@ -244,11 +244,11 @@
 // If age > 18 and country == “India” → log “Eligible for Vote”
 // Else → “Not Eligible”
 
-let age = Number(prompt("Enter your age:"));
-let country = prompt("Enter your country:").trim().toLowerCase();
+// let age = Number(prompt("Enter your age:"));
+// let country = prompt("Enter your country:").trim().toLowerCase();
 
-if (age > 18 && country === "india") {
-  console.log("Eligible for Vote");
-} else {
-  console.log("Not Eligible");
-}
+// if (age > 18 && country === "india") {
+//   console.log("Eligible for Vote");
+// } else {
+//   console.log("Not Eligible");
+// }
